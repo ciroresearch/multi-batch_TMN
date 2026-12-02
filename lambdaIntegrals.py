@@ -1,7 +1,7 @@
 """Implemented by Federico Zocco
     Last update: 9 November 2026
     
-Calculation of the circularity index of the compartmental 
+Calculation of the time-window circularity of the compartmental 
 networks designed in [1].
 
 References:
