@@ -6,7 +6,11 @@ linear network designed in [1] in the case of
 "reduce and replace".
 
 References:
-    [1] THE PAPER BASED ON THIS CODE
+    [1] Zocco, F. and Malvezzi, M., 2026. Multi-batch 
+    thermodynamical material networks: Principles,
+    visualization, and circularity 
+    designs. Preprint available on Research 
+    Square: https://dx.doi.org/10.21203/rs.3.rs-11985511/v1.
     [2] Zocco, F., Sopasakis, P., Smyth, B., and 
     Haddad, W.M., 2022. Thermodynamical Material Networks for 
     Modeling, Planning, and Control of Circular Material 
