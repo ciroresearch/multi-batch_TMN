@@ -10,10 +10,12 @@ References:
     visualization, and circularity 
     designs. Preprint available on Research 
     Square: https://dx.doi.org/10.21203/rs.3.rs-11985511/v1.
-    [2] Zocco, F., Sopasakis, P., Smyth, B., and 
-    Haddad, W.M., 2022. Thermodynamical Material Networks for 
-    Modeling, Planning, and Control of Circular Material 
-    Flows. arXiv preprint arXiv:2111.10693.
+    [2] Zocco, F., Sopasakis, P., Smyth, B. 
+    and Haddad, W.M., 2023. Thermodynamical 
+    material networks for modeling, planning, 
+    and control of circular material flows. 
+    International Journal of Sustainable Engineering, 
+    16(1), pp. 1-14.
     [3] Zocco, F., 2026. Circularity of 
     thermodynamical material networks: Indicators, 
     examples, and algorithms. Circular Economy and 
