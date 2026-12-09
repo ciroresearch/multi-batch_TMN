@@ -1,5 +1,5 @@
 # Python implementation of a multi-batch setting of thermodynamical material networks (TMNs)
-This repository contains the source code of the paper: Zocco, F. and Malvezzi, M., 2026. _Multi-batch thermodynamical material networks: Principles, visualization, and circularity designs_. Preprint available on Research Square: https://dx.doi.org/10.21203/rs.3.rs-11985511/v1. 
+This repository contains the source code of the paper: Zocco, F. and Malvezzi, M., 2026. _Multi-batch thermodynamical material networks: Principles, visualization, and circularity designs_. Preprint available at: https://dx.doi.org/10.21203/rs.3.rs-11985511/v1. 
 
 ## Description of Files
 * Scripts beginning with _NetL__ refer to the case of the linear network.
